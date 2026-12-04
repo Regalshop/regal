@@ -1,0 +1,712 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>رگال</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+        <link rel="stylesheet" href="STYLE.CSS">
+
+</head>
+
+<body dir="rtl">
+  
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>رگال | فروشگاه آنلاین پوشاک</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="regal-header">
+
+  <div class="top-bar">
+    <div class="top-inner">
+      <span>🚚 ارسال رایگان خریدهای بالای 5000000 هزار تومان</span>
+      <span>🔥 تخفیف‌های ویژه رگال</span>
+      <span>☎ پشتیبانی مشتریان</span>
+    </div>
+  </div>
+
+  <div class="main-header">
+
+    <a href="#" class="brand-logo">
+      <svg viewBox="0 0 60 60" fill="none">
+        <path d="M30 8 C30 2 40 2 40 10 C40 16 30 16 30 22"
+          stroke="currentColor" stroke-width="3"
+          stroke-linecap="round"/>
+
+        <path d="M30 22 L7 42 Q5 45 10 45 H50 Q55 45 53 42 L30 22Z"
+          stroke="currentColor" stroke-width="3"
+          stroke-linejoin="round"/>
+      </svg>
+
+      <span class="brand-name">رگال</span>
+      <span class="brand-en">REGAL</span>
+    </a>
+
+    <div class="search-box">
+      <input type="search" id="searchInput"
+        placeholder="جستجو در محصولات فروشگاه...">
+
+      <button id="searchButton" aria-label="جستجو">
+        🔍
+      </button>
+    </div>
+
+    <div class="header-actions">
+
+      <a href="#" class="header-action">
+        <span class="action-icon">♡</span>
+        <span>علاقه‌مندی‌ها</span>
+      </a>
+
+      <a href="#" class="header-action">
+        <span class="action-icon">♙</span>
+        <span>حساب کاربری</span>
+      </a>
+
+      <a href="#" class="cart-button">
+        🛒 سبد خرید
+        <b id="cartCount">۰</b>
+      </a>
+
+    </div>
+
+  </div>
+
+  <nav class="navigation">
+
+    <button class="mobile-menu-btn" id="menuToggle">
+      ☰ منوی فروشگاه
+    </button>
+
+    <div class="nav-menu" id="navMenu">
+
+      <a href="#" class="nav-link active">صفحه اصلی</a>
+      <a href="#products" class="nav-link">فروشگاه</a>
+      <a href="#products" class="nav-link">جدیدترین محصولات</a>
+      <a href="#products" class="nav-link">تخفیف‌های ویژه</a>
+      <a href="#footer" class="nav-link">درباره ما</a>
+      <a href="#footer" class="nav-link">تماس با ما</a>
+
+    </div>
+
+  </nav>
+
+</header>
+
+
+<!-- ================= HERO BANNER ================= -->
+
+<section class="hero-banner">
+<img src="Regal Persian Fashion Store Banner.png" alt="">
+  <div class="hero-content">
+    
+
+    <span class="hero-label">REGAL COLLECTION</span>
+
+    
+
+</section>
+
+
+<!-- ================= PRODUCTS SECTION ================= -->
+
+<main class="shop-layout" id="products">
+
+  <!-- SIDEBAR -->
+
+  <aside class="sidebar" id="sidebar">
+
+    <div class="sidebar-header">
+
+      <h3 style="color: red;">فروشگاه رگال</h3>
+
+      <span class="filter-count" id="filterCount">
+        ۰ فیلتر فعال
+      </span>
+
+    </div>
+
+
+    <!-- Categories -->
+
+    <div class="filter-section">
+
+      <button class="section-title">
+        دسته‌بندی محصولات
+        <span class="arrow">⌃</span>
+      </button>
+
+      <div class="section-content">
+
+        <label class="check-item">
+          پوشاک مردانه
+          <input type="checkbox" class="category-filter"
+            value="مردانه">
+        </label>
+
+        <label class="check-item">
+          پوشاک زنانه
+          <input type="checkbox" class="category-filter"
+            value="زنانه">
+        </label>
+
+        <label class="check-item">
+          اکسسوری
+          <input type="checkbox" class="category-filter"
+            value="اکسسوری">
+        </label>
+
+        <label class="check-item">
+          کفش
+          <input type="checkbox" class="category-filter"
+            value="کفش">
+        </label>
+
+      </div>
+
+    </div>
+
+
+    <!-- Price -->
+
+    <div class="filter-section">
+
+      <button class="section-title">
+        محدوده قیمت
+        <span class="arrow">⌃</span>
+      </button>
+
+      <div class="section-content">
+
+        <div class="price-value" id="priceValue">
+          ۲۰,۰۰۰,۰۰۰ تومان
+        </div>
+
+        <input type="range"
+          id="priceRange"
+          min="100000"
+          max="20000000"
+          step="100000"
+          value="20000000">
+
+        <div class="price-labels">
+          <span>۱۰۰ هزار</span>
+          <span>۲۰ میلیون</span>
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- Brands -->
+
+    <div class="filter-section">
+
+      <button class="section-title">
+        برند محصولات
+        <span class="arrow">⌃</span>
+      </button>
+
+      <div class="section-content">
+
+        <input type="text"
+          class="search-box brand-search"
+          id="brandSearch"
+          placeholder="جستجوی برند...">
+
+        <div class="brand-list">
+
+          <label class="check-item">
+            Nike
+            <input type="checkbox" class="brand-filter"
+              value="Nike">
+          </label>
+
+          <label class="check-item">
+            Adidas
+            <input type="checkbox" class="brand-filter"
+              value="Adidas">
+          </label>
+
+          <label class="check-item">
+            Puma
+            <input type="checkbox" class="brand-filter"
+              value="Puma">
+          </label>
+
+          <label class="check-item">
+            Zara
+            <input type="checkbox" class="brand-filter"
+              value="Zara">
+          </label>
+
+          <label class="check-item">
+            CK
+            <input type="checkbox" class="brand-filter"
+              value="CK">
+          </label>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- Availability -->
+
+    <div class="filter-section">
+
+      <button class="section-title">
+        وضعیت کالا
+        <span class="arrow">⌃</span>
+      </button>
+
+      <div class="section-content">
+
+        <label class="check-item">
+          فقط کالاهای موجود
+          <input type="checkbox" id="availableFilter">
+        </label>
+
+        <label class="check-item">
+          فقط کالاهای تخفیف‌دار
+          <input type="checkbox" id="discountFilter">
+        </label>
+
+      </div>
+
+    </div>
+
+
+    <!-- Buttons -->
+
+    <div class="footer-actions">
+
+      <button class="btn btn-primary" id="applyBtn">
+        اعمال فیلترها
+      </button>
+
+      <button class="btn btn-reset" id="resetBtn">
+        پاک کردن
+      </button>
+
+    </div>
+
+  </aside>
+
+
+  <!-- ================= PRODUCT POSTS AREA ================= -->
+
+  <section class="products-area">
+
+    <div class="products-heading">
+
+      <div>
+        <h2>محصولات رگال</h2>
+        <p>جدیدترین محصولات با بهترین کیفیت</p>
+      </div>
+
+      <button class="sidebar-toggle" id="sidebarToggle">
+        ☰ فیلترها
+      </button>
+
+    </div>
+
+
+    <div class="products-toolbar">
+
+      <span id="resultCount">۶ محصول</span>
+
+      <select id="sortProducts">
+        <option value="default">مرتب‌سازی پیش‌فرض</option>
+        <option value="low">ارزان‌ترین</option>
+        <option value="high">گران‌ترین</option>
+      </select>
+
+    </div>
+
+
+    <!--
+      محل اصلی ایجاد پست‌های محصولات:
+      برای افزودن محصول جدید، یک product-card را
+      کپی کن و اطلاعات و تصویر آن را تغییر بده.
+    -->
+
+    <div class="product-grid" id="productGrid">
+
+
+      <!-- PRODUCT 1 -->
+
+      <article class="product-card"
+        data-category="مردانه"
+        data-brand="Nike"
+        data-price="1500000"
+        data-stock="yes"
+        data-discount="yes">
+
+        <div class="product-image">
+
+          <span class="discount-badge">۲۰٪ تخفیف</span>
+
+          <img src="image (1).jpeg"
+            alt="هودی مردانه">
+
+          <button class="favorite-btn">♡</button>
+
+        </div>
+
+        <div class="product-info">
+
+          <span class="product-brand">زنده باد ایران</span>
+
+          <h3>مانتو زنانه</h3>
+
+          <div class="product-price">
+            <del>810000</del>
+            <strong>550000 تومان</strong>
+          </div>
+
+          <button class="add-cart">
+            افزودن به سبد خرید
+          </button>
+
+        </div>
+
+      </article>
+
+
+      <!-- PRODUCT 2 -->
+
+      <article class="product-card"
+        data-category="مردانه"
+        data-brand="Adidas"
+        data-price="2000000"
+        data-stock="yes"
+        data-discount="no">
+
+        <div class="product-image">
+
+          <img src="003.jpeg"
+            alt="تی شرت مردانه">
+
+          <button class="favorite-btn">♡</button>
+
+        </div>
+
+        <div class="product-info">
+
+          <span class="product-brand">زنده باد ایران</span>
+
+          <h3>مانتو </h3>
+
+          <div class="product-price">
+            <strong>450000 تومان</strong>
+          </div>
+
+          <button class="add-cart">
+            افزودن به سبد خرید
+          </button>
+
+        </div>
+
+      </article>
+
+
+      <!-- PRODUCT 3 -->
+
+      <article class="product-card"
+        data-category="زنانه"
+        data-brand="Zara"
+        data-price="1800000"
+        data-stock="yes"
+        data-discount="yes">
+
+        <div class="product-image">
+
+          <span class="discount-badge">۱۰٪ تخفیف</span>
+
+          <img src="0004.jpeg"
+            alt="پوشاک زنانه">
+
+          <button class="favorite-btn">♡</button>
+
+        </div>
+
+        <div class="product-info">
+
+          <span class="product-brand">زنده باد ایران</span>
+
+          <h3>مانتو طرح کت</h3>
+
+          <div class="product-price">
+            <del>520000</del>
+            <strong>350000 تومان</strong>
+          </div>
+
+          <button class="add-cart">
+            افزودن به سبد خرید
+          </button>
+
+        </div>
+
+      </article>
+
+
+      <!-- PRODUCT 4 -->
+
+      <article class="product-card"
+        data-category="کفش"
+        data-brand="Nike"
+        data-price="3500000"
+        data-stock="yes"
+        data-discount="no">
+
+        <div class="product-image">
+
+          <img src="0005.jpeg"
+            alt="شومیز">
+
+          <button class="favorite-btn">♡</button>
+
+        </div>
+
+        <div class="product-info">
+
+          <span class="product-brand">زنده باد ایران</span>
+
+          <h3>شومیز</h3>
+
+          <div class="product-price">
+            <del>720000</del> 
+            <strong>650000 تومان</strong>
+          </div>
+
+          <button class="add-cart">
+            افزودن به سبد خرید
+          </button>
+
+        </div>
+
+      </article>
+
+
+      <!-- PRODUCT 5 -->
+
+      <article class="product-card"
+        data-category="مردانه"
+        data-brand="Puma"
+        data-price="1200000"
+        data-stock="no"
+        data-discount="no">
+
+        <div class="product-image">
+
+          <!-- <span class="stock-badge">ناموجود</span> -->
+
+          <img src="0006.jpeg"
+            alt=" شومیز">
+
+          <button class="favorite-btn">♡</button>
+
+        </div>
+
+        <div class="product-info">
+
+          <span class="product-brand">زنده باد ایران</span>
+
+          <h3>شومیز مانتویی راه راه</h3>
+
+          <div class="product-price">
+           <del>490000</del> 
+            <strong>380000 تومان</strong>
+          </div>
+
+          <button class="add-cart">
+            افزودن به سبد خرید
+          </button>
+
+        </div>
+
+      </article>
+
+
+      <!-- PRODUCT 6 -->
+
+      <article class="product-card"
+        data-category="اکسسوری"
+        data-brand="CK"
+        data-price="900000"
+        data-stock="yes"
+        data-discount="no">
+
+        <div class="product-image">
+
+          <img src="0007.jpeg"
+            alt="شومیز">
+
+          <button class="favorite-btn">♡</button>
+
+        </div>
+
+        <div class="product-info">
+
+          <span class="product-brand">زنده باد ایران</span>
+
+          <h3>شومیز مانتویی</h3>
+
+          <div class="product-price">
+            <del>5890000</del> 
+            <strong>499000 تومان</strong>
+          </div>
+
+          <button class="add-cart">
+            افزودن به سبد خرید
+          </button>
+
+        </div>
+
+      </article>
+
+
+    </div>
+
+    <div class="empty-result" id="emptyResult">
+      محصولی با مشخصات انتخابی شما پیدا نشد.
+    </div>
+
+  </section>
+
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="site-footer" id="footer">
+
+  <div class="footer-container">
+
+    <div class="footer-main">
+
+      <div class="footer-column footer-about">
+
+        <h2 class="footer-logo">
+          رگال <span>REGAL</span>
+        </h2>
+
+        <p>
+          تجربه‌ای متفاوت از خرید آنلاین؛
+          انتخابی خاص برای سبک زندگی خاص شما.
+          رگال، همراه استایل شما.
+        </p>
+
+        <div class="social-links">
+          <a href="#">IG</a>
+          <a href="#">TG</a>
+          <a href="#">WA</a>
+        </div>
+
+      </div>
+
+
+      <div class="footer-column">
+
+        <h3>دسترسی سریع</h3>
+
+        <ul>
+          <li><a href="#">صفحه اصلی</a></li>
+          <li><a href="#products">فروشگاه</a></li>
+          <li><a href="#products">جدیدترین محصولات</a></li>
+          <li><a href="#products">تخفیف‌های ویژه</a></li>
+        </ul>
+
+      </div>
+
+
+      <div class="footer-column">
+
+        <h3>خدمات مشتریان</h3>
+
+        <ul>
+          <li><a href="#">راهنمای خرید</a></li>
+          <li><a href="#">روش‌های ارسال</a></li>
+          <li><a href="#">شرایط بازگشت کالا</a></li>
+          <li><a href="#">سؤالات متداول</a></li>
+        </ul>
+
+      </div>
+
+
+      <div class="footer-column footer-contact">
+
+        <h3>ارتباط با ما</h3>
+
+        <p>تلفن پشتیبانی: شماره فروشگاه</p>
+        <p>ایمیل: info@example.com</p>
+        <p>آدرس: ایران، سمنان</p>
+
+      </div>
+
+    </div>
+
+
+    <div class="newsletter">
+
+      <div>
+        <h3>عضویت در خبرنامه</h3>
+        <p>از جدیدترین محصولات و تخفیف‌ها باخبر شوید.</p>
+      </div>
+
+      <form class="newsletter-form" id="newsletterForm">
+
+        <input type="email"
+          id="newsletterEmail"
+          placeholder="ایمیل شما..."
+          required>
+
+        <button type="submit">
+          عضویت
+        </button>
+
+      </form>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+      <p>
+        © تمامی حقوق این وب‌سایت متعلق به فروشگاه رگال است.
+      </p>
+
+      <div class="footer-bottom-links">
+        <a href="#">حریم خصوصی</a>
+        <a href="#">شرایط استفاده</a>
+      </div>
+
+    </div>
+
+  </div>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
